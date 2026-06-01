@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia de la Natación - El Arte del Agua</title>
+    <style>
+        /* Variables de color inspiradas en el agua */
+        :root {
+            --azul-profundo: #012a4a;
+            --azul-oceano: #01497c;
+            --azul-mar: #2a6f97;
+            --azul-claro: #468faf;
+            --azul-celeste: #89c2d9;
+            --agua-marina: #a9d6e5;
+            --blanco-espuma: #f0f8ff;
+        }
+
+        /* Configuración base y fondo con degradado líquido */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, var(--azul-profundo), var(--azul-mar), var(--azul-claro));
+            background-attachment: fixed;
+            color: var(--blanco-espuma);
+            line-height: 1.6;
+        }
+
+        /* Encabezado con efecto de burbujas y olas */
+        header {
+            background: linear-gradient(to bottom, rgba(1, 42, 74, 0.9), rgba(1, 73, 124, 0.8));
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 5px solid var(--agua-marina);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px var(--agua-marina), 0 0 20px var(--azul-celeste);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: var(--agua-marina);
+            font-style: italic;
+        }
+
+        /* Contenedor principal */
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Secciones con estilo de "bloques de agua" translúcidos */
+        section {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 20px 50px 20px 50px; /* Bordes asimétricos simulando fluidez */
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px rgba(1, 42, 74, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Efecto al pasar el cursor sobre las secciones */
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px rgba(169, 214, 229, 0.4);
+            border-color: var(--agua-marina);
+        }
+
+        h2 {
+            color: var(--agua-marina);
+            font-size: 1.8rem;
+            border-bottom: 2px dashed rgba(169, 214, 229, 0.5);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        /* Estilo para las listas de hitos históricos */
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 15px;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        /* Viñetas personalizadas como gotas de agua */
+        li::before {
+            content: "💧";
+            position: absolute;
+            left: 0;
+            top: 2px;
+            font-size: 1rem;
+        }
+
+        /* Destacados de texto */
+        .destacado {
+            background-color: rgba(137, 194, 217, 0.2);
+            border-left: 4px solid var(--agua-marina);
+            padding: 15px;
+            margin: 20px 0;
+            font-style: italic;
+            border-radius: 0 10px 10px 0;
+        }
+
+        /* Pie de página */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: var(--azul-profundo);
+            color: var(--azul-celeste);
+            font-size: 0.9rem;
+            border-top: 3px solid var(--azul-mar);
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>La Historia de la Natación</h1>
+        <p>El fluir de la humanidad a través del agua</p>
+    </header>
+
+    <div class="container">
+
+        <section id="origenes">
+            <h2>Orígenes Prehistóricos</h2>
+            <p>La natación es tan antigua como la propia humanidad. Antes de ser un deporte, nadar era una habilidad de supervivencia esencial para la caza, la pesca y la protección contra depredadores.</p>
+            <div class="destacado">
+                ¿Sabías qué? Las pinturas rupestres más antiguas que muestran a personas nadando se encuentran en la "Cueva de los Nadadores", en el desierto del Sahara, y datan de hace aproximadamente 10,000 años.
+            </div>
+        </section>
+
+        <section id="antiguedad">
+            <h2>Egipto, Grecia y Roma</h2>
+            <p>En las grandes civilizaciones antiguas, el agua jugaba un papel crucial:</p>
+            <ul>
+                <li><strong>Egipto:</strong> El arte de la natación estaba muy arraigado; se consideraba una actividad de la nobleza y los hijos de los faraones tomaban lecciones obligatorias.</li>
+                <li><strong>Grecia Clásica:</strong> Nadar era fundamental para el entrenamiento militar. Un insulto común de la época para describir a alguien ignorante era decir que "no sabía ni leer ni nadar".</li>
+                <li><strong>Imperio Romano:</strong> La natación formaba parte de la educación básica de los ciudadanos y los soldados. Además, construyeron enormes termas y piscinas públicas.</li>
+            </ul>
+        </section>
+
+        <section id="edad-media">
+            <h2>El Declive en la Edad Media</h2>
+            <p>Con la caída del Imperio Romano, la natación sufrió un gran retroceso en Europa. Debido a supersticiones y falsas creencias médicas, la población temía que el agua transmitiera enfermedades y pestes. Como consecuencia, las piscinas públicas se cerraron y el arte de nadar se perdió casi por completo entre las masas durante siglos.</p>
+        </section>
+
+        <section id="renacimiento">
+            <h2>El Renacer Moderno</h2>
+            <p>A partir del siglo XIX, la natación regresó con fuerza gracias a un enfoque higienista y deportivo:</p>
+            <ul>
+                <li><strong>1837:</strong> Se fundó en Londres la primera organización oficial de natación, realizando las primeras competencias modernas en piscinas artificiales.</li>
+                <li><strong>1896:</strong> La natación masculina se consagró como deporte oficial en los primeros Juegos Olímpicos de la era moderna en Atenas.</li>
+                <li><strong>1912:</strong> En los Juegos Olímpicos de Estocolmo, se permitió finalmente la participación de las mujeres en las competencias de natación.</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Historia de la Natación. Creado con un diseño fluido y refrescante.</p>
+    </footer>
+
+</body>
+</html>

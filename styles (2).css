@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NATACION</title>
+    <style>
+        :root {
+            --primary: #001d3d; /* Azul Profundo */
+            --secondary: #ff002b; /* Rojo Deportivo */
+            --accent: #ffc300; /* Dorado Victoria */
+            --light: #f8f9fa;
+            --dark: #121212;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+        }
+
+        /* --- NAVEGACIÓN --- */
+        nav {
+            background: var(--primary);
+            color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 4px solid var(--secondary);
+        }
+
+        nav h1 {
+            font-style: italic;
+            font-weight: 900;
+            letter-spacing: -1px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                        url('https://upload.wikimedia.org/wikipedia/commons/d/d7/H%C3%A0bit_Saludable.jpg') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+        }
+
+        .hero h2 {
+            font-size: 4rem;
+            text-transform: uppercase;
+            font-style: italic;
+            margin-bottom: 10px;
+            text-shadow: 3px 3px var(--secondary);
+        }
+
+        /* --- MARCADORES RÁPIDOS --- */
+        .live-scores {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            padding: 20px;
+            margin-top: -50px;
+            flex-wrap: wrap;
+        }
+
+        .score-card {
+            background: white;
+            padding: 15px 30px;
+            border-radius: 5px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            border-left: 5px solid var(--secondary);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .score-card .team { font-weight: 800; }
+        .score-card .points {
+            background: var(--dark);
+            color: var(--accent);
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+
+        /* --- NOTICIAS --- */
+        .content {
+            padding: 50px 5%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .news-card {
+            background: white;
+            overflow: hidden;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .news-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .news-img {
+            height: 200px;
+            background: #ddd;
+            width: 100%;
+        }
+
+        .news-info {
+            padding: 20px;
+        }
+
+        .news-info span {
+            color: var(--secondary);
+            font-weight: bold;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+        }
+
+        .news-info h3 {
+            margin: 10px 0;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 40px;
+            margin-top: 50px;
+        }
+
+        .btn {
+            background: var(--secondary);
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            text-transform: uppercase;
+            font-weight: 900;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .btn:hover {
+            background: white;
+            color: var(--secondary);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h1>NATACION<span style="color: var(--secondary);">MEXICO</span></h1>
+        <ul>
+            <li><a href="DEPORTES.html">PRODUCTOS</a></li>
+            <li><a href="#">EVENTOS</a></li>
+            <li><a href="#">CURIOSIDADS</a></li>
+            <li><a href="#">DATOS</a></li>
+        </ul>
+        <nav>
+    <ul>
+        <li><a href="index.html">Introducción</a></li>
+        <li><a href="DEPORTES.html">Deportes</a></li>
+        <li><a href="ACTIVIDADFISICA.html">Deportes</a></li>
+    </ul>
+</nav>
+<p></p>
+<nav>
+    <ul>
+        <li><a href="#calorias">Calorías Quemadas</a></li>
+        <li><a href="#comparacion">Comparación de Actividades</a></li>
+        <li><a href="#calendario">Calendario de Rutinas</a></li>
+    </ul>
+</nav>
+    </nav>
+
+    <header class="hero">
+        <h2>HECHO PARA TODOS</h2>
+        <p>Toda la información del deporte mundial en tiempo real</p>
+        <br>
+        <button class="btn">Últimas Noticias</button>
+    </header>
+
+    <section class="live-scores">
+        <div class="score-card">
+            <span class="team">RMA</span> <span class="points">2</span>
+            <span>vs</span>
+            <span class="points">1</span> <span class="team">BAR</span>
+            <small style="color: red; margin-left: 10px;">• EN VIVO</small>
+        </div>
+        <div class="score-card">
+            <span class="team">LAL</span> <span class="points">112</span>
+            <span>vs</span>
+            <span class="points">105</span> <span class="team">GSW</span>
+            <small>FINAL</small>
+        </div>
+    </section>
+
+    <main class="content">
+        <article class="news-card">
+            <div class="news-img" style="background: url('https://fitbody.mx/cdn/shop/articles/4.-Beneficios-de-practicar-natacion.jpg?v=1669658387') center/cover;"></div>
+            <div class="news-info">
+                <span>QUE ES LA NATACION</span>
+                <h3>La natación es la habilidad y el deporte de desplazarse en el agua utilizando las extremidades del cuerpo, sin apoyos artificiales. Es considerada una de las actividades físicas más completas, ya que combina ejercicio cardiovascular con acondicionamiento muscular de bajo impacto.</h3>
+                
+            </div>
+        </article>
+
+        <article class="news-card">
+            <div class="news-img" style="background: url('https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&q=80&w=400') center/cover;"></div>
+            <div class="news-info">
+                <span>NBA</span>
+                <h3>MVP de la semana: Rendimiento histórico en la cancha</h3>
+                <p>Una racha de 40 puntos por partido pone al base estrella en la cima de las estadísticas.</p>
+            </div>
+        </article>
+
+        <article class="news-card">
+            <div class="news-img" style="background: url('https://images.unsplash.com/photo-1530549387631-fbb129c13d98?auto=format&fit=crop&q=80&w=400') center/cover;"></div>
+            <div class="news-info">
+                <span>Juegos Olímpicos</span>
+                <h3>Preparativos finales para la gran cita del año</h3>
+                <p>Las delegaciones comienzan a llegar a la villa olímpica con expectativas de récord.</p>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SportCenter - El líder mundial en deportes.</p>
+    </footer>
+
+</body>
+</html>
